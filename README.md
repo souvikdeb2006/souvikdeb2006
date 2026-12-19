@@ -14,7 +14,7 @@
 
 ## About Me
 
-I’m a self-driven learner from Bangladesh with a strong interest in technology, business, marketing, entrepreneurship, and digital innovation. I completed my HSC in 2026 and am planning to pursue a BBA in Marketing at Shoolini University.
+I’m a self-driven learner based in Solan, Himachal Pradesh, with a strong interest in technology, business, marketing, entrepreneurship, and digital innovation. I completed my HSC in 2026 and am planning to pursue a BBA in Marketing at Shoolini University.
 
 My long-term goal is to become a successful entrepreneur and business professional. I enjoy learning independently, exploring new technologies, creating digital projects, and understanding how technology and business can work together to create useful experiences.
 
