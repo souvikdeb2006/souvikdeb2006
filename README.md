@@ -1,3 +1,5 @@
+![Souvik Debnath GitHub profile cover](https://raw.githubusercontent.com/souvikdeb2006/souvikdeb2006/main/assets/github-profile-cover.jpg)
+
 <!-- Profile README for souvikdeb2006 -->
 
 <h1 align="center">Hi, I'm Souvik Debnath</h1>
