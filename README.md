@@ -50,7 +50,8 @@ Facebook Marketing, Facebook Ads, Instagram Marketing, YouTube channel marketing
 
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
 ![Ideogram](https://img.shields.io/badge/Ideogram-111111?style=flat-square&logoColor=white)
-
+<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square" alt="Photoshop">
+<img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square" alt="Illustrator">
 **Experience level:** Confident and practical for content creation and social media work.
 
 Social media creative design, promotional graphics, content visuals, basic branding, visual communication, and creative design for digital platforms.
