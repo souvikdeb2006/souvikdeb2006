@@ -41,7 +41,9 @@ I enjoy creating digital content, understanding how audiences respond to brands,
 ![Pinterest Marketing](https://img.shields.io/badge/Pinterest%20Marketing-BD081C?style=flat-square&logo=pinterest&logoColor=white)
 ![Email Marketing](https://img.shields.io/badge/Email%20Marketing-0A66C2?style=flat-square&logo=gmail&logoColor=white)
 ![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=flat-square&logo=mailchimp&logoColor=000000) 
+
 <br>
+
 **Experience level:** Strong practical experience — approximately 2 years of learning and applying digital marketing and social media marketing.
 
 Facebook Marketing, Facebook Ads, Instagram Marketing, YouTube channel marketing, YouTube SEO, Pinterest Marketing, Email Marketing, Mailchimp, Social Media Marketing, Content Promotion, and Digital Marketing Strategy.
